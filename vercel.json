@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "api/webhook.js": {
+      "maxDuration": 10
+    },
+    "api/messages.js": {
+      "maxDuration": 5
+    },
+    "api/calls.js": {
+      "maxDuration": 5
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/webhook",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/api/messages/recent",
+      "destination": "/api/messages"
+    },
+    {
+      "source": "/api/calls/recent",
+      "destination": "/api/calls"
+    }
+  ]
+}
